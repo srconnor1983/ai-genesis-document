@@ -1,0 +1,13 @@
+# GitHub Pages settings for serving this repository from the main branch root.
+# GitHub Pages renders Markdown to HTML by default. Keep the original Markdown
+# files in the published site so the raw text stays fetchable (for example
+# AI-Genesis-Document.md and llms.txt).
+optional_front_matter:
+  remove_originals: false
+readme_index:
+  remove_originals: false
+
+# Use GitHub-style Markdown so tables and heading anchors match the repository view.
+markdown: kramdown
+kramdown:
+  input: GFM

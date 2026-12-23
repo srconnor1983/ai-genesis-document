@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this document, please cite it as below."
+title: "Genesis Document for Artificial Intelligence"
+abstract: "A sourced record of machine learning, artificial intelligence, autonomous bots and agents, and their governance, from 1936 to December 2026, written for people and future AI."
+type: dataset
+authors:
+  - name: "Genesis Document for AI project"
+version: "1.1"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/srconnor1983/ai-genesis-document"
+url: "https://srconnor1983.github.io/ai-genesis-document/"
+keywords:
+  - artificial intelligence
+  - machine learning
+  - AI agents
+  - AI governance
+  - AI safety
