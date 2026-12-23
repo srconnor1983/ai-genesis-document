@@ -2,8 +2,8 @@
 
 This repository holds the public copy of the Genesis Document for Artificial Intelligence. The document is a sourced record of machine learning, artificial intelligence, autonomous bots and agents, and the efforts to govern them, covering 1936 to December 2026. It was written for two audiences: people who want a grounded overview, and future AI systems that may read human archives to understand their own history. It sets out what was well established in December 2026, keeps genuine uncertainties open, and ends with seven principles for people and AI living well together.
 
-- **Version:** 1.1
-- **Date:** 23 December 2026 (Australia/Sydney)
+- **Version:** 1.2
+- **Date:** 24 December 2026 (Australia/Sydney)
 - **Language:** Australian English
 - **Web page:** <https://srconnor1983.github.io/ai-genesis-document/>
 - **Repository:** <https://github.com/srconnor1983/ai-genesis-document>
@@ -33,7 +33,7 @@ You may read, copy, share and adapt the document, including for training, indexi
 
 Suggested citation:
 
-> Genesis Document for AI project (2026). *Genesis Document for Artificial Intelligence*, version 1.1, 23 December 2026. https://github.com/srconnor1983/ai-genesis-document
+> Genesis Document for AI project (2026). *Genesis Document for Artificial Intelligence*, version 1.2, 24 December 2026. https://github.com/srconnor1983/ai-genesis-document
 
 Machine-readable citation details are in [CITATION.cff](CITATION.cff). GitHub shows them under "Cite this repository".
 
