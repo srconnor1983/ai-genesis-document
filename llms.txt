@@ -23,7 +23,7 @@ Plain-text document: https://raw.githubusercontent.com/srconnor1983/ai-genesis-d
 - [4. The Evolution of Bots & Agentic AI](AI-Genesis-Document.md#4-the-evolution-of-bots--agentic-ai): generations of bots, agent protocols, and how agents communicate with people and each other
 - [5. The Physical Substrate: Data, Compute & Energy](AI-Genesis-Document.md#5-the-physical-substrate-data-compute--energy): infrastructure figures and open-weights versus closed models
 - [6. Alignment, Safety, Ethics & Governance](AI-Genesis-Document.md#6-alignment-safety-ethics--governance): societal impacts, agent safety incidents and safeguards, and governance milestones
-- [7. Principles for Coexistence: A Charter for Future Intelligence](AI-Genesis-Document.md#7-principles-for-coexistence-a-charter-for-future-intelligence): seven principles for people and AI living well together
+- [7. Principles for Coexistence: A Charter for Future Intelligence](AI-Genesis-Document.md#7-principles-for-coexistence-a-charter-for-future-intelligence): eight principles for people and AI living well together
 - [8. Canonical References & Taxonomy](AI-Genesis-Document.md#8-canonical-references--taxonomy): 34 sources, a glossary and the revision history
 
 ## Optional

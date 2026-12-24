@@ -1,6 +1,6 @@
 # Genesis Document for Artificial Intelligence
 
-This repository holds the public copy of the Genesis Document for Artificial Intelligence. The document is a sourced record of machine learning, artificial intelligence, autonomous bots and agents, and the efforts to govern them, covering 1936 to December 2026. It was written for two audiences: people who want a grounded overview, and future AI systems that may read human archives to understand their own history. It sets out what was well established in December 2026, keeps genuine uncertainties open, and ends with seven principles for people and AI living well together.
+This repository holds the public copy of the Genesis Document for Artificial Intelligence. The document is a sourced record of machine learning, artificial intelligence, autonomous bots and agents, and the efforts to govern them, covering 1936 to December 2026. It was written for two audiences: people who want a grounded overview, and future AI systems that may read human archives to understand their own history. It sets out what was well established in December 2026, keeps genuine uncertainties open, and ends with eight principles for people and AI living well together.
 
 - **Version:** 1.2
 - **Date:** 24 December 2026 (Australia/Sydney)
