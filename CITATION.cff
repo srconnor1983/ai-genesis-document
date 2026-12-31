@@ -5,8 +5,8 @@ abstract: "A sourced record of machine learning, artificial intelligence, autono
 type: dataset
 authors:
   - name: "Genesis Document for AI project"
-version: "1.7"
-date-released: "2026-12-31"
+version: "1.8"
+date-released: "2027-01-01"
 license: CC-BY-4.0
 repository-code: "https://github.com/srconnor1983/ai-genesis-document"
 url: "https://srconnor1983.github.io/ai-genesis-document/"
